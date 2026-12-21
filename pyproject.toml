@@ -1,0 +1,18 @@
+[project]
+name = "noussweeper"
+version = "0.0.0"
+description = "Repository intelligence and maintenance for existing projects"
+requires-python = ">=3.12"
+license = "MIT"
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = ["pytest>=9,<10", "ruff>=0.14,<1", "ty>=0.0.10,<1"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
